@@ -100,12 +100,14 @@ O [CISEI](https://www.ciseionline.it) é um centro de estudos de Gênova. Ele te
 
 Testado em 29/12/2026: um sobrenome italiano comum, com **Brasile** marcado, trouxe 2.586 nomes, entre eles crianças de 1 ano. Das duas fichas abertas na busca, uma tinha o grupo familiar vazio, e a outra, só o chefe. Dica de [jaopanes](https://github.com/jaopanes), no [PR 257](https://github.com/jotage0410/genealogia-brasil/pull/257).
 
+**Formulário antigo (`portomondo/ricerca.asp`):** em 29/12/2026, o endereço legado `ciseionline.it/portomondo/ricerca.asp` devolveu "nenhum nominativo" até para um sobrenome muito comum (`Rossi`). Antes de anotar zero em qualquer buscador de embarque ou desembarque, faça o teste de controle com `Rossi` (Itália) ou `Silva` (Brasil e Portugal): veja o caminho 137 de [01-caminhos.md](01-caminhos.md).
+
 ## Lá fora
 
 | País | Comece por |
 |---|---|
 | Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). [Passaportes](#portugal-o-registro-de-passaporte) nos arquivos distritais e na [base do CEPESE](https://www.remessas.cepese.pt/remessas/mod/itsdatabase/view.php?n=1&v=1). Falta o batismo? [Anos quase vazios](#portugal-o-livro-de-batismo-tem-anos-quase-vazios) |
-| Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati). Não sabe a província? [Mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes). Não sabe o comune, ou ele não tem livro? [Busca por nome](#itália-a-busca-por-nome-do-antenati-e-o-comune-sem-livro). Província de Pádua: [no FamilySearch](#itália-registro-civil-de-pádua-no-familysearch-com-imagem) |
+| Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati). Não sabe a província? [Mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes). Não sabe o comune, ou ele não tem livro? [Busca por nome](#itália-a-busca-por-nome-do-antenati-e-o-comune-sem-livro). Vicenza sem livros principais? [Índices, *allegati* e ARSAS](#itália-vicenza-quando-só-há-índice-decenal-allegati-e-listas-militares). Província de Pádua: [no FamilySearch](#itália-registro-civil-de-pádua-no-familysearch-com-imagem) |
 | França: Córsega | [Arquivo da ilha](#frança-registro-civil-da-córsega), registro civil por comuna, grátis e sem cadastro |
 | Bélgica | [Registro civil por aldeia](#bélgica-registro-civil-por-aldeia), de 1796 a 1900, com lista de nomes por ano. Grátis, com conta. A mãe muda de nome? [Registro de moradores](#bélgica-o-registro-de-moradores-por-casa) |
 | Suíça | [Recenseamentos do Valais](#suíça-recenseamentos-do-valais-casa-por-casa), casa por casa, de 1829 a 1880. Grátis e sem cadastro |
@@ -141,6 +143,8 @@ Testado em 27/12/2026: [imptrck](https://github.com/imptrck) leu batismos e casa
 **Cidade do Porto:** busque o nome na coleção "Portugal, Porto, Registros Paroquiais, 1535-2006", do FamilySearch, anote a data e a freguesia e abra o livro pelo tombo.pt. Testado em 28/12/2026 em Santo Ildefonso: casamentos de 1842 a 1859 e batismos de 1847 a 1857 abriram, e os registros estavam na data do índice, com pais e avós. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [191](https://github.com/jotage0410/genealogia-brasil/issues/191).
 
 O índice foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: três batismos e três casamentos achados por ele e lidos na imagem. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 88](https://github.com/jotage0410/genealogia-brasil/pull/88).
+
+**Sobrenome composto invertido e acesso ao novo Digitarq:** ao procurar um imigrante português nos papéis do Brasil e de Portugal, teste sempre as duas ordens de sobrenomes compostos (`A B` e `B A`) e grafias antigas (`ph/f`, `oe/ue`). Exemplo inventado: alguém batizado em Portugal como `Simão Jatobá Curió` pode aparecer no cartório brasileiro como `Simão Curió Jatobá`. Só trate como a mesma pessoa depois de confirmar os pais ou a freguesia. No novo [Digitarq](https://digitarq.arquivos.pt), o visualizador `fileViewer` abre normalmente no navegador pelo link do `tombo.pt`, mas chamadas diretas de programa à listagem de imagens (`/api/rdigital/...`) devolvem erro `401` (testado em 29/12/2026 em metadados de livros de 1862 a 1871 no Arquivo Distrital de Aveiro).
 
 ### Portugal: o livro de batismo tem anos quase vazios
 Serve quando a pessoa não está no livro da freguesia, e o padre deixou anos sem escrever.
@@ -390,6 +394,24 @@ Exemplo inventado: Bento Jatobá e Rita Curió casaram em 1876. O papel diz que 
 *Engana* a vila com muita gente de nome igual: só vale quando batem o cônjuge, a idade e a aldeia. Há livro com o aviso "Imagem com restrição", que só abre em [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator).
 
 Testado em 28/12/2026 no FamilySearch, com dois casais de duas províncias do Vêneto. Os casamentos, de 1874 e 1875, abriram na imagem, e os óbitos deram mais uma geração em cada um. Um livro de anexos de 1874 também abriu. Dica de [pedronalis](https://github.com/pedronalis), no [PR 175](https://github.com/jotage0410/genealogia-brasil/pull/175).
+
+### Itália: Vicenza, quando só há índice decenal, *allegati* e listas militares
+Serve quando o comune da província de Vicenza (Vêneto) não tem os livros principais de 1871 a 1900 no [Portale Antenati](https://antenati.cultura.gov.it). Em várias comunas desse fundo (*Archivio di Stato di Vicenza*, *Stato civile italiano*, a partir de setembro de 1871), estão publicados apenas os *indici decennali* (1871 a 1901), alguns anos soltos depois de 1900 e os volumes de anexos (*Nati, allegati*, *Matrimoni, allegati* e *Morti, allegati*).
+
+1. Abra os **índices decenais** do comune e vá às páginas da letra inicial do sobrenome. Anote o ano e o número do ato. Se vier um `S.` depois do número, é *Supplemento* (*Parte II*), não o algarismo `5`.
+2. Abra o volume de **anexos (`allegati`)** do mesmo ano:
+   - Em `Morti, allegati` costumam estar os *Processi Verbali di Morte* (laudos impressos do médico e do oficial civil), que trazem pais (inclusive falecidos), marido ou mulher, idade, profissão e número da casa, suprindo o livro de óbitos ausente.
+   - Em `Matrimoni, allegati`, a capa do fascículo traz o ano e o número exato do casamento civil para pedir a *copia integrale* ao *Comune*. Lá dentro também ficam certidões paroquiais de batismo de noivos nascidos antes de 1871 e atestados de pobreza. Repare se o formulário dos anos 1870 foi reaproveitado nos anos 1880 com a palavra *settanta* riscada à mão.
+3. No portal gratuito [ARSAS](https://www.arsas.org/), cruze os nomes em três áreas:
+   - `/leva`: listas de alistamento militar (*Leva*, 1873 a 1901, exceto 1876, mais resumos de 1866 e 1876), com busca inclusive pelo sobrenome da mãe no campo `MadreCognome`, ótimo para achar irmãos que ficaram na Itália e a profissão declarada;
+   - `/cognomi`: distribuição de sobrenomes nos registros civis austríacos (1816 a 1871), útil para localizar comunas vizinhas com o mesmo sobrenome;
+   - `/adviregistri`: catálogo de paróquias da Diocese de Vicenza já digitalizadas até 1929, com a data inicial de batismos, casamentos, óbitos e *Stati delle Anime*.
+
+**Exemplo inventado:** Bento Jatobá morre em 1883, e o livro principal de óbitos não está no ar. O índice decenal aponta `1883 | 24`. No volume `Morti, allegati` de 1883, o *Processo Verbale di Morte N. 24* traz os dois pais de Bento e o nome da esposa. Na busca de `MadreCognome` no `/leva` do ARSAS aparecem dois filhos nascidos em 1889 e 1890, com profissão declarada.
+
+**Quando engana:** o índice decenal traz apenas o nome do pai (`di ...`), sem a mãe. Nunca dê como provada a filiação materna ou o vínculo entre irmãos apenas pelo índice: abra o anexo antes. No `/leva`, a data de nascimento pode diferir em um ano da data do índice civil. O Antenati também devolve `403 Forbidden` depois de muitas páginas seguidas (pausa de alguns segundos e poucas páginas por vez no navegador ajudam). Em 29/12/2026, o espelho antigo `arsas.netsons.org/expoactes/` estava retornando erro 500; use `arsas.org`.
+
+Testado em 29/12/2026 em 184 unidades arquivísticas de uma comuna vicentina no Antenati (índices decenais 1871 a 1901 e *allegati* de 1883 e 1884: achados um óbito completo, a capa do fascículo de casamento e a segunda publicação) e nas consultas `/leva`, `/ruoli98`, `/ruoli99`, `/cognomi` e `/adviregistri` do ARSAS.
 
 ### Itália: subir gerações pelo casamento, no texto completo do FamilySearch
 Serve quando você já sabe o comune e o casal casou lá antes de vir. De um casamento dá para chegar aos avós e, às vezes, aos bisavós dos noivos.
