@@ -691,7 +691,7 @@ Exemplo inventado: o índice de uma busca por `Bento Jatobá` em 1860 aponta a c
 
 *Engana:* nem toda paróquia tem todos os séculos digitalizados; a página exibida em `?pg=` pode ser diferente da numeração impressa no papel; e o mesmo livro pode ter cadernos separados para nascimentos, casamentos e óbitos.
 
-Testado em 29/12/2026: abrimos e lemos grátis, sem login, assentos manuscritos de batismo e casamento do século XIX em livros paroquiais da Vestfália no Matricula Online, incluindo um batismo que o índice atribuía à sede do distrito e duas falhas de carregamento registradas como leitura parcial.
+Testado em 29/12/2026: abrimos e lemos grátis, sem login, assentos manuscritos de batismo e casamento do século XIX em livros paroquiais da Vestfália no Matricula Online, incluindo um batismo que o índice atribuía à sede do distrito e duas falhas de carregamento registradas como leitura parcial. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
 
 ### Alemanha: Hesse Renano, da aldeia ao livro da igreja
 Serve quando a família era católica e veio da região de Alzey, Worms e Mainz. O papel daqui costuma dizer só "Alemanha", "Hesse" ou "Prússia". São duas fontes grátis e sem login: uma dá a **aldeia e o navio**, a outra mostra a **página do livro**.
@@ -829,6 +829,7 @@ Entre 1795 e 1918 a Polônia não existia como país independente: seu territór
 
 - **Índices gratuitos:** [Geneteka](https://geneteka.genealodzy.pl) (mantido pela Sociedade Genealógica Polonesa). Filtre pela província (*województwo*) e teste o sobrenome sem sufixo feminino (`-ska` / `-ski`, `-owa` / `-ic`).
 - **Imagens oficiais:** [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl), dos Arquivos Estatais da Polônia (retornou HTTP 403 para programa em 27/12/2026; abrir no navegador). Para partes da antiga Galícia e áreas católicas, confira também o [Matricula Online](https://data.matricula-online.eu).
+  - **O link de uma imagem falhou?** Isso não quer dizer que o livro não tem imagem. Abra a ficha do livro no [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl) e olhe **Skany**. **Skany (0)** quer dizer que a ficha não tem imagens. Com outro número, abra uma miniatura. Exemplo inventado: o link antigo da folha de Rita Curió falhou, mas a ficha diz **Skany (20)**. Abra a miniatura 7 e confira o número da folha no papel, porque a capa também conta. Testado em 29/12/2026: um link direto falhou, e as imagens abriram pela ficha. *Engana:* a conexão também tinha mudado no teste, então o site pode só ter falhado naquela hora. Dica de [rugged97](https://github.com/rugged97), no [PR 407](https://github.com/jotage0410/genealogia-brasil/pull/407).
 - **Igrejas no Brasil e na origem:** poloneses costumavam ser católicos latinos; ucranianos, greco-católicos ou ortodoxos. Em assentos antigos, a letra pode estar em latim, alemão, polonês ou cirílico (russo/ucraniano).
 - **No Brasil:** comece pelos PDFs da *Coleção Pontos de Acesso* do DEAP ([fontes/parana.md](../fontes/parana.md)), pelo índice do APESC (Santa Catarina) e pelo AHRS ([fontes/rio-grande-do-sul.md](../fontes/rio-grande-do-sul.md)).
 
